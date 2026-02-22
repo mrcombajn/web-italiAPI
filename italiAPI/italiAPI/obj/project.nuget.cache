@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "GsngoIOGMv0=",
+  "success": true,
+  "projectFilePath": "/home/mateuszostrowski/Documenti/web-italiAPI/italiAPI/italiAPI/italiAPI.csproj",
+  "expectedPackageFiles": [
+    "/home/mateuszostrowski/.nuget/packages/microsoft.aspnetcore.openapi/10.0.3/microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "/home/mateuszostrowski/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512",
+    "/home/mateuszostrowski/.nuget/packages/system.text.json/8.0.5/system.text.json.8.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}
