@@ -1,0 +1,6 @@
+@italiAPI_HostAddress = http://localhost:5254
+
+GET {{italiAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

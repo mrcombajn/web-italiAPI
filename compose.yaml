@@ -1,0 +1,7 @@
+﻿services:
+  italiapi:
+    image: italiapi
+    build:
+      context: .
+      dockerfile: italiAPI/Dockerfile
+
