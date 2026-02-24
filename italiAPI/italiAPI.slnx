@@ -2,5 +2,7 @@
   <Folder Name="/Solution Items/">
     <File Path="compose.yaml" />
   </Folder>
-  <Project Path="italiAPI/italiAPI.csproj" />
+  <Project Path="IntegrationTests/IntegrationTests.csproj" />
+  <Project Path="italiAPI.csproj" />
+  <Project Path="UnitTests/UnitTests.csproj" />
 </Solution>
